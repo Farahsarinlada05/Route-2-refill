@@ -1,0 +1,6 @@
+{
+  "name": "Route2Refill",
+  "description": "แอปนำทางไปจุดเติมน้ำเพื่อลดพลาสติกแบบใช้ครั้งเดียวทิ้ง พร้อมระบบสะสมแต้มและแลกของรางวัล",
+  "requestFramePermissions": ["geolocation", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
